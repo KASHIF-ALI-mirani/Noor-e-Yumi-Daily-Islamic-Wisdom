@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345003574609",
+    "project_id": "noor-yomi",
+    "storage_bucket": "noor-yomi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345003574609:android:e9c4d550c9609015fbff70",
+        "android_client_info": {
+          "package_name": "com.example.noor_yomi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6tzbvWcFC57czAp5MaibtShU7DUjtpiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
